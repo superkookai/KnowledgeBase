@@ -268,6 +268,8 @@ Stewart Lynch
 ### AppleMusicLikeDetailView
 - [AppleMusicLikeDetailView](https://github.com/superkookai/AppleMusicLikeDetailView) `Extract color from image` to use as background color or `Using image blur` as the background => or [ReusableArtworkBackgroundWithCache](https://github.com/superkookai/ReusableArtworkBackgroundWithCache) with `actor` to `cache` background
  
+### [TryFromBlogs](https://github.com/superkookai/TryFromBlogs)
+- Custom Container API `ForEach(subviews:content:)`, `Group(subviews:transform:)`, `ForEach(sections:content:)`
 ***
 > Others
 ### [KeyChainSwiftUI](https://github.com/superkookai/KeyChainSwiftUI)
