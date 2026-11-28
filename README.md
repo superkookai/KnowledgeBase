@@ -1,23 +1,23 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
 ## Swift/SwiftUI
-
-<table>
-  <tr>
-    <th>Repository</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/superkookai/SwiftUIArchitect">SwiftUI Architect</a></td>
-    <td>
-      <ul>
-        <li>SwiftUI Architecture (ViewModel,Model,Service)</li>
-        <li>Sendable handling (Swift Concurrency - @MainActor,actor,nonisolated,@concurrent)</li>
-        <li>Make Views/Previews/Testing easier</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+***
+> Architecture
+### [SwiftUIArchitecture](https://github.com/superkookai/SwiftUIArchitect)
+#### [https://www.swiftyplace.com/blog](https://www.swiftyplace.com/blog)
+- SwiftUI Architecture (ViewModel,Model,Service)
+- Sendable handling (Swift Concurrency - @MainActor,actor,nonisolated,@concurrent)
+- Make Views/Previews/Testing easier
+***
+> FoundationModels
+### [MyWines-LabelReader](https://github.com/superkookai/MyWines-LabelReader)
+#### [https://www.createchsol.com/index.html](https://www.createchsol.com/index.html)
+- Image Extracting with FoundationModels (Attachment) with Vision OCR framework
+- Resizing image to use with AI
+- Zoom/Pan
+- UIKit Camera
+- @Bindable, @FocusState
+***
 
 - **SnapCards** - Flash cards app with `Foundation Models`
 [SnapCards](https://github.com/superkookai/SnapCards)
@@ -226,7 +226,7 @@
 - **ToolbarTabBar for OS27** Stewart Lynch [ToolbarTabBar](https://github.com/superkookai/ToolbarTabBar)
 - **CustomBinding** Custom `Binding` with Optional Value by Stewart Lynch [CustomBinding](https://github.com/superkookai/CustomBindings-starterProject)
 - **Presently** HWS+ Select Contacts and make Notifications [Presently](https://github.com/superkookai/Presently)
-- **SwiftUIArchitecture** SwiftUI Architecture (ViewModel,Model,Service) with Sendable handling (Swift Concurrency - @MainActor,actor,nonisolated,@concurrent) - to make Views/Previews/Testing easier. [SwiftUIArchitecture](https://github.com/superkookai/SwiftUIArchitect)
+
 
 # Python FastAPI and AI
 
