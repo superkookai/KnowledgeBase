@@ -1,5 +1,22 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
+<table>
+  <tr>
+    <th>Category</th>
+    <th>Items</th>
+  </tr>
+  <tr>
+    <td>Fruits</td>
+    <td>
+      <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 - **SnapCards** - Flash cards app with `Foundation Models`
 [SnapCards](https://github.com/superkookai/SnapCards)
 
