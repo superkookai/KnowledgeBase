@@ -1,4 +1,4 @@
-# Learning Swift/SwiftUI Projects from HWS and others
+# Learning Swift/SwiftUI/AI/FastAPI/Python
 
 - **SnapCards** - Flash cards app with `Foundation Models`
 [SnapCards](https://github.com/superkookai/SnapCards)
