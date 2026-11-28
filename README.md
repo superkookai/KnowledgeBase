@@ -8,7 +8,7 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td>[SwiftUIArchitecture](https://github.com/superkookai/SwiftUIArchitect)</td>
+    <td><a href="https://github.com/superkookai/SwiftUIArchitect">SwiftUI Architect</a></td>
     <td>
       <ul>
         <li>SwiftUI Architecture (ViewModel,Model,Service)</li>
