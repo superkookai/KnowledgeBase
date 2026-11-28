@@ -1,50 +1,22 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
+## Swift/SwiftUI
+
 <table>
   <tr>
-    <th>Category</th>
-    <th>Items</th>
+    <th>Repository</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>Fruits</td>
+    <td>[SwiftUIArchitecture](https://github.com/superkookai/SwiftUIArchitect)</td>
     <td>
       <ul>
-        <li>Apple</li>
-        <li>Banana</li>
-        <li>Orange</li>
+        <li>SwiftUI Architecture (ViewModel,Model,Service)</li>
+        <li>Sendable handling (Swift Concurrency - @MainActor,actor,nonisolated,@concurrent)</li>
+        <li>Make Views/Previews/Testing easier</li>
       </ul>
     </td>
   </tr>
-</table>
-
-<table>
-  <table-row>
-    <table-cell>
-      **Category**
-    </table-cell>
-    <table-cell>
-      **Items**
-    </table-cell>
-  </table-row>
-  <table-row>
-    <table-cell>Fruits</table-cell>
-    <table-cell>
-      <list marker="bullet">
-        <list-item>Apple</list-item>
-        <list-item>Banana</list-item>
-        <list-item>Orange</list-item>
-      </list>
-    </table-cell>
-  </table-row>
-  <table-row>
-    <table-cell>Vegetables</table-cell>
-    <table-cell>
-      <list marker="bullet">
-        <list-item>Carrot</list-item>
-        <list-item>Broccoli</list-item>
-      </list>
-    </table-cell>
-  </table-row>
 </table>
 
 - **SnapCards** - Flash cards app with `Foundation Models`
