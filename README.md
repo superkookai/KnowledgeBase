@@ -280,6 +280,7 @@ Stewart Lynch
 ### [TryFromBlogs](https://github.com/superkookai/TryFromBlogs)
 - Custom Container API `ForEach(subviews:content:)`, `Group(subviews:transform:)`, `ForEach(sections:content:)`
 - Scroll-driven effects `scrollTransition(_:axis:transition:)`, `visualEffect(_:)`, `onScrollGeometryChange(for:of:action:)`, `onScrollVisibilityChange(threshold:_:)`
+- SwiftUI Way Note (see SwiftUIWay.md)
 ***
 > Others
 ### [KeyChainSwiftUI](https://github.com/superkookai/KeyChainSwiftUI)
