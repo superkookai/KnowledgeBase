@@ -248,6 +248,15 @@ Stewart Lynch
 ### [CustomBinding](https://github.com/superkookai/CustomBindings-starterProject)
 Stewart Lynch
 - Custom `Binding` with Optional Value 
+
+### [NavigationTransitioniOS27](https://github.com/superkookai/NavigationTransitionsiOS27)
+Stewart Lynch
+- Automatic => Normally slide left to right
+- Zoom => using `.matchedTransitionSource(id: destination.id, in: transitionNamespace)` with `.navigationTransition(.zoom(sourceID: destination.id, in: transitionNamespace))`
+- Sheet/FullscreenCover => Normally slide up
+- Sheet/FullscreenCover Crossfade => using `.navigationTransition(.crossFade)`
+- Sheet/FullscreenCover can use `.presentationDetents()`, `.presentationBackground()` and others
+- FullscreenCover + Crossfade + .presentationBackground() => Can create custom Alert another way from using `.ovelay
  
 ***
 > My Own Projects and trying
