@@ -1,5 +1,6 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
+***
 ## Table of content
 ## Swift/SwiftUI
 - [Architecture](#architecture)
@@ -11,7 +12,7 @@
 - [Others](#others)
 
 ## [Python FastAPI and AI](#python-fastapi-and-ai)
-
+***
 
 ## Swift/SwiftUI
 
