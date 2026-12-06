@@ -1,7 +1,21 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
+## Table of content
 ## Swift/SwiftUI
-> Architecture
+- [Architecture](#architecture)
+- [FoundationModels](#foundationmodels)
+- [Networking](#networking)
+- [HWS+ Projects](#hws-projects)
+- [Navigation, Error Handling, Searching](#navigation-error-handling-searching)
+- [My Own Projects and trying](#my-own-projects-and-trying)
+- [Others](#others)
+
+## [Python FastAPI and AI](#python-fastapi-and-ai)
+
+
+## Swift/SwiftUI
+
+## Architecture
 ### [SwiftUIArchitecture](https://github.com/superkookai/SwiftUIArchitect)
 [https://www.swiftyplace.com/blog](https://www.swiftyplace.com/blog)
 - SwiftUI Architecture (ViewModel,Model,Service)
@@ -9,7 +23,8 @@
 - Make Views/Previews/Testing easier
 - Navigation Coordinator
 ***
-> FoundationModels
+
+## FoundationModels
 ### [Questionable](https://github.com/superkookai/Questionable)
 HWS+
 -  `FoundationModels with PCC/On-Device`, make `AI-Service` for using PCC over on device, generate any Generable type, `@Generable`, `@Guide`, do some refinements generating before Quiz Question generating, save to `SwiftData`, create QuizView using QuizAttempt to wrap SavedQuiz on SwiftData, `NavigationStack with path`, `swipeAction+swipeActionsContainer`, `onDelete`, `interactiveDismissDisabled`=>prevent user dismissal eg. sheet, `accessibilityLabel`, edit `Scheme Options to simulate FoundationModels availability` 
@@ -40,7 +55,8 @@ HWS+
 HWS+
 - macOS App `Foundation Models` with `DynamicGenerationSchema` and `Batch session`, with `Copy to Clipboard`, Slider, Picker, Menu and more. And Vibe Coding with Codex on `Global Custom Alert`
 ***
-> Networking
+
+## Networking
 ### [RequestNetworkManager](https://github.com/superkookai/RequestNetworkManager-StarterProject)
 [https://www.createchsol.com/index.html](https://www.createchsol.com/index.html)
 - Using NetworkManager with Endpoint, HTTPMethod, Custom URLRequest (with Headers, Encoded Body, GET/POST/PUT/DELETE) and Decoding return Data with Generic type, and custom Error
@@ -64,7 +80,8 @@ HWS+
 ### [NetworkMonitor](https://github.com/superkookai/NetworkReachabilityDemo)
 
 ***
-> HWS+ Projects
+
+## HWS+ Projects
 ### [KobayashiMaru](https://github.com/superkookai/KobayashiMaru)
 - Refactoring SwiftUI projects
 
@@ -222,7 +239,8 @@ Imitate Apple News game
 - Select Contacts and make Notifications
 
 ***
-> Navigation, Error Handling, Searching
+
+## Navigation, Error Handling, Searching
 ### [GlobalErrorHandling](https://github.com/superkookai/GlobalErrorHandling)
 - Set ShowErrorAction to `EnvironmentKey` then make it show error globally via overlay or sheet.
 
@@ -259,7 +277,8 @@ Stewart Lynch
 - FullscreenCover + Crossfade + .presentationBackground() => Can create custom Alert another way from using `.ovelay
  
 ***
-> My Own Projects and trying
+
+## My Own Projects and trying
 ### [PiggySpending](https://github.com/superkookai/PiggySpending)
 - SwiftUI/SwiftData/Notification/GeminiAI/Custom alert/Custom fullScreenCover/Global Alert/Custom Chart/Chart frameworks/etc.
 
@@ -282,7 +301,8 @@ Stewart Lynch
 - Scroll-driven effects `scrollTransition(_:axis:transition:)`, `visualEffect(_:)`, `onScrollGeometryChange(for:of:action:)`, `onScrollVisibilityChange(threshold:_:)`
 - SwiftUI Way Note (see SwiftUIWay.md)
 ***
-> Others
+
+## Others
 ### [KeyChainSwiftUI](https://github.com/superkookai/KeyChainSwiftUI)
 - Noah using `KeyChain` in SwiftUI (created @propertywrapper)
 
