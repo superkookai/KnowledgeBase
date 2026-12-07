@@ -302,6 +302,7 @@ Stewart Lynch
 - Scroll-driven effects `scrollTransition(_:axis:transition:)`, `visualEffect(_:)`, `onScrollGeometryChange(for:of:action:)`, `onScrollVisibilityChange(threshold:_:)`
 - SwiftUI Way Note (see SwiftUIWay.md)
 - Adaptive Layout with `containerRelativeFrame`
+- Response to Geometry Change using `onGeometryChange(for:of:action:)` and using `horizontalSizeClass` environment, both trigger difference layouts in AdaptiveView (using AnyLayout inside AdaptiveView to avoid structure if/else)
 ***
 
 ## Others
