@@ -1,6 +1,5 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
-***
 ## Table of content
 ## Swift/SwiftUI
 - [Architecture](#architecture)
@@ -12,7 +11,6 @@
 - [Others](#others)
 
 ## [Python FastAPI and AI](#python-fastapi-and-ai)
-***
 
 ## Swift/SwiftUI
 
@@ -23,7 +21,7 @@
 - Sendable handling (Swift Concurrency - @MainActor,actor,nonisolated,@concurrent)
 - Make Views/Previews/Testing easier
 - Navigation Coordinator
-***
+
 
 ## FoundationModels
 ### [Questionable](https://github.com/superkookai/Questionable)
@@ -55,7 +53,7 @@ HWS+
 ### [MockingBird](https://github.com/superkookai/MockingBird)
 HWS+
 - macOS App `Foundation Models` with `DynamicGenerationSchema` and `Batch session`, with `Copy to Clipboard`, Slider, Picker, Menu and more. And Vibe Coding with Codex on `Global Custom Alert`
-***
+
 
 ## Networking
 ### [RequestNetworkManager](https://github.com/superkookai/RequestNetworkManager-StarterProject)
@@ -80,7 +78,6 @@ HWS+
 
 ### [NetworkMonitor](https://github.com/superkookai/NetworkReachabilityDemo)
 
-***
 
 ## HWS+ Projects
 ### [KobayashiMaru](https://github.com/superkookai/KobayashiMaru)
@@ -239,7 +236,6 @@ Imitate Apple News game
 ### [Presently](https://github.com/superkookai/Presently)
 - Select Contacts and make Notifications
 
-***
 
 ## Navigation, Error Handling, Searching
 ### [GlobalErrorHandling](https://github.com/superkookai/GlobalErrorHandling)
@@ -277,7 +273,6 @@ Stewart Lynch
 - Sheet/FullscreenCover can use `.presentationDetents()`, `.presentationBackground()` and others
 - FullscreenCover + Crossfade + .presentationBackground() => Can create custom Alert another way from using `.ovelay
  
-***
 
 ## My Own Projects and trying
 ### [PiggySpending](https://github.com/superkookai/PiggySpending)
@@ -303,7 +298,7 @@ Stewart Lynch
 - SwiftUI Way Note (see SwiftUIWay.md)
 - Adaptive Layout with `containerRelativeFrame`
 - Response to Geometry Change using `onGeometryChange(for:of:action:)` and using `horizontalSizeClass` environment, both trigger difference layouts in AdaptiveView (using AnyLayout inside AdaptiveView to avoid structure if/else)
-***
+- Custom Binding with `subscript get-set`. Binding closure (get-set) => SwiftUI need to create new Binding closure every time the body re-evaluating.
 
 ## Others
 ### [KeyChainSwiftUI](https://github.com/superkookai/KeyChainSwiftUI)
@@ -331,7 +326,7 @@ From Freecodecamp
 4. [UIKit with delegate in SwiftUI using UIViewRepresentable](https://github.com/superkookai/UIKitwithSwiftUI-uikit-delegate)
 5. [SwiftUI view in UIKit UITableViewCell using UIHostingConfiguration](https://github.com/superkookai/UIKitwithSwiftUI-Swiftui-UITableViewCell)
 6. [UIKit Preview using UIViewControllerRepresentable](https://github.com/superkookai/UIKitwithSwiftUI-uikit-preview)
-***
+
 
 ## Python FastAPI and AI
 
@@ -340,5 +335,5 @@ From Freecodecamp
 
 ### [GeminiFlashSmart](https://github.com/superkookai/GeminiFlashSmart) 
 - Call Gemini API with FastAPI use **FlashSmartX** to be client (iOS) 
-***
+
 
