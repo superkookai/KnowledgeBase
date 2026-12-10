@@ -1,7 +1,7 @@
 # Learning Swift/SwiftUI/AI/FastAPI/Python
 
 ## Table of content
-## Swift/SwiftUI
+
 - [Architecture](#architecture)
 - [FoundationModels](#foundationmodels)
 - [Networking](#networking)
@@ -9,8 +9,7 @@
 - [Navigation, Error Handling, Searching](#navigation-error-handling-searching)
 - [My Own Projects and trying](#my-own-projects-and-trying)
 - [Others](#others)
-
-## [Python FastAPI and AI](#python-fastapi-and-ai)
+- [Python FastAPI and AI](#python-fastapi-and-ai)
 
 ## Swift/SwiftUI
 
