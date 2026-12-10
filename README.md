@@ -336,4 +336,5 @@ From Freecodecamp
 ### [GeminiFlashSmart](https://github.com/superkookai/GeminiFlashSmart) 
 - Call Gemini API with FastAPI use **FlashSmartX** to be client (iOS) 
 
-
+### [BMI Calculator](https://superkookai.github.io/bmi-calculator/)
+- Create Github Pages with Gemini Canvas
