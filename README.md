@@ -2,11 +2,11 @@
 
 ## Table of content
 
-- [Architecture](#architecture)
-- [FoundationModels](#foundationmodels)
-- [Networking](#networking)
+- [SwiftUI Architecture](#architecture)
+- [Apple FoundationModels](#foundationmodels)
+- [SwiftUI Networking](#networking)
 - [HWS+ Projects](#hws-projects)
-- [Navigation, Error Handling, Searching](#navigation-error-handling-searching)
+- [SwiftUI Navigation, Error Handling, Searching](#navigation-error-handling-searching)
 - [My Own Projects and trying](#my-own-projects-and-trying)
 - [Others](#others)
 - [Python FastAPI and AI](#python-fastapi-and-ai)
@@ -21,6 +21,7 @@
 - Make Views/Previews/Testing easier
 - Navigation Coordinator
 
+[Back TOC](#table-of-content)
 
 ## FoundationModels
 ### [Questionable](https://github.com/superkookai/Questionable)
@@ -53,6 +54,7 @@ HWS+
 HWS+
 - macOS App `Foundation Models` with `DynamicGenerationSchema` and `Batch session`, with `Copy to Clipboard`, Slider, Picker, Menu and more. And Vibe Coding with Codex on `Global Custom Alert`
 
+[Back TOC](#table-of-content)
 
 ## Networking
 ### [RequestNetworkManager](https://github.com/superkookai/RequestNetworkManager-StarterProject)
@@ -77,7 +79,7 @@ HWS+
 
 ### [NetworkMonitor](https://github.com/superkookai/NetworkReachabilityDemo)
 
-
+[Back TOC](#table-of-content)
 ## HWS+ Projects
 ### [KobayashiMaru](https://github.com/superkookai/KobayashiMaru)
 - Refactoring SwiftUI projects
@@ -235,6 +237,7 @@ Imitate Apple News game
 ### [Presently](https://github.com/superkookai/Presently)
 - Select Contacts and make Notifications
 
+[Back TOC](#table-of-content)
 
 ## Navigation, Error Handling, Searching
 ### [GlobalErrorHandling](https://github.com/superkookai/GlobalErrorHandling)
@@ -272,6 +275,7 @@ Stewart Lynch
 - Sheet/FullscreenCover can use `.presentationDetents()`, `.presentationBackground()` and others
 - FullscreenCover + Crossfade + .presentationBackground() => Can create custom Alert another way from using `.ovelay
  
+[Back TOC](#table-of-content)
 
 ## My Own Projects and trying
 ### [PiggySpending](https://github.com/superkookai/PiggySpending)
@@ -298,6 +302,9 @@ Stewart Lynch
 - Adaptive Layout with `containerRelativeFrame`
 - Response to Geometry Change using `onGeometryChange(for:of:action:)` and using `horizontalSizeClass` environment, both trigger difference layouts in AdaptiveView (using AnyLayout inside AdaptiveView to avoid structure if/else)
 - Custom Binding with `subscript get-set`. Binding closure (get-set) => SwiftUI need to create new Binding closure every time the body re-evaluating.
+- Adding CardScanView using VisionKit `VNDocumentCameraViewController` to scan Name card edge-to-edge, and can scan multiple cards in batch.
+
+[Back TOC](#table-of-content)
 
 ## Others
 ### [KeyChainSwiftUI](https://github.com/superkookai/KeyChainSwiftUI)
@@ -326,6 +333,7 @@ From Freecodecamp
 5. [SwiftUI view in UIKit UITableViewCell using UIHostingConfiguration](https://github.com/superkookai/UIKitwithSwiftUI-Swiftui-UITableViewCell)
 6. [UIKit Preview using UIViewControllerRepresentable](https://github.com/superkookai/UIKitwithSwiftUI-uikit-preview)
 
+[Back TOC](#table-of-content)
 
 ## Python FastAPI and AI
 
@@ -337,3 +345,5 @@ From Freecodecamp
 
 ### [BMI Calculator](https://superkookai.github.io/bmi-calculator/)
 - Create Github Pages with Gemini Canvas
+
+[Back TOC](#table-of-content)
