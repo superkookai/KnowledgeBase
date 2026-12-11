@@ -303,6 +303,7 @@ Stewart Lynch
 - Response to Geometry Change using `onGeometryChange(for:of:action:)` and using `horizontalSizeClass` environment, both trigger difference layouts in AdaptiveView (using AnyLayout inside AdaptiveView to avoid structure if/else)
 - Custom Binding with `subscript get-set`. Binding closure (get-set) => SwiftUI need to create new Binding closure every time the body re-evaluating.
 - Adding CardScanView using VisionKit `VNDocumentCameraViewController` to scan Name card edge-to-edge, and can scan multiple cards in batch.
+- FoundationModels from SwiftAIPlaybook (HWS)
 
 [Back TOC](#table-of-content)
 
