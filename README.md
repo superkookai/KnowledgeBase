@@ -303,6 +303,7 @@ Stewart Lynch
 - Response to Geometry Change using `onGeometryChange(for:of:action:)` and using `horizontalSizeClass` environment, both trigger difference layouts in AdaptiveView (using AnyLayout inside AdaptiveView to avoid structure if/else)
 - Custom Binding with `subscript get-set`. Binding closure (get-set) => SwiftUI need to create new Binding closure every time the body re-evaluating.
 - Adding CardScanView using VisionKit `VNDocumentCameraViewController` to scan Name card edge-to-edge, and can scan multiple cards in batch. Also add select Scan in Landscape/Protrait. And this section also have `LockOrientation.md` and `NormalizeToLandcape.md` -- (This section created by Gemini Neon)
+- PhotoCardImporter using `DetectDocumentSegmentationRequest` from Vision framework to detect edge-to-edge from photos. Also have manual rotate button.
 - FoundationModels from SwiftAIPlaybook (HWS)
 
 [Back TOC](#table-of-content)
