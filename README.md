@@ -309,6 +309,10 @@ Stewart Lynch
 [Back TOC](#table-of-content)
 
 ## Others
+
+### [AppleWalletAnimation](https://github.com/superkookai/AppleWalletCardAnimation)
+- KavSoft `onGeometryChange`, `onScrollGeometryChange`, `visualEffect`, `capture list of Values in Sendable Closure`, `sheet` presentations.
+
 ### [KeyChainSwiftUI](https://github.com/superkookai/KeyChainSwiftUI)
 - Noah using `KeyChain` in SwiftUI (created @propertywrapper)
 
