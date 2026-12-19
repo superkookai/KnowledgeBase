@@ -237,6 +237,14 @@ Imitate Apple News game
 ### [Presently](https://github.com/superkookai/Presently)
 - Select Contacts and make Notifications
 
+### [GameNight](https://github.com/superkookai/GameNight)
+- SwiftData, CoreSpotlight, AppIntents, and Siri AI (iOS27.3)
+- CoreSpotlight => IndexedEntity, EntityQuery, SnippetRepresentableEntity
+- AppIntents => @AppIntent(.tool), @AppEntity(.generable), .appEntityIdentifier
+- SwiftData => Shared ModelContainer using `static` (Own by App)
+- Siri Metadata Analyzer
+- Skills Bundle
+
 [Back TOC](#table-of-content)
 
 ## Navigation, Error Handling, Searching
