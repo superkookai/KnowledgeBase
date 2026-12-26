@@ -245,6 +245,13 @@ Imitate Apple News game
 - Siri Metadata Analyzer
 - Skills Bundle
 
+### [LetItSnow](https://github.com/superkookai/LetItSnow)
+- Canva with symbol tag, why copy context, context actions order matter
+- TimelineView to make Canva render over time
+- How to make snow in Models => make each drop model => make array of drops model => update drops over time (call update function in TimelineView/Canva) 
+- macOS MenuBarExtra, NSWindow (many propeties to explore), NSHostingView making SwiftUI view to AppKit, track mouse location with NSEvent.mouseLocation
+- Adapt to iOS from mouse location to DragGesture location value
+
 [Back TOC](#table-of-content)
 
 ## Navigation, Error Handling, Searching
